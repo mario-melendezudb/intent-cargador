@@ -1,0 +1,12 @@
+package com.example.ejemplocargador
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.widget.Toast
+
+class BatteryCheckReceiver : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) {
+        Toast.makeText(context, "Batería baja", Toast.LENGTH_SHORT).show()
+    }
+}
